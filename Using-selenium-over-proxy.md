@@ -1,0 +1,5 @@
+- Chromeのドライバ設定で対応
+  - https://qiita.com/skimhiro/items/de501f45607d6a09cde5
+- BrowserMob Proxyで対応
+  - http://naruoga.hatenablog.com/entry/2018/02/04/225909
+  - ただし BrowserMob Proxyは開発が停止しているので、BrowserUp Proxyを使う方がいいらしい
