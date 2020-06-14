@@ -163,7 +163,7 @@ $ sudo systemctl start vncserver@:1
   - https://www.tightvnc.com/download.php
   - 上からインストーラを入手しインストール（細かい手順は省略）
 - TIghtVNC Viewerを起動する
-  ここまでの手順通りに設定していれば、`192.168.33.20:5901`で接続できる
+  ここまでの手順通りに設定していれば、`192.168.33.10:5901`で接続できる
   - Vnc Authenticationダイアログに入力する値は`vncpasswd`で設定したもの。ここでは `password`
   - これで画面を表示される
 
